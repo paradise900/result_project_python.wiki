@@ -6,4 +6,4 @@ The program has already been trained on a large amount of data and is ready to e
 
 * More about us [About](https://github.com/paradise900/result_project_python/wiki/About)
 
-* Some instructions](https://github.com/paradise900/result_project_python/wiki/How-to-work)
+* Some [instructions](https://github.com/paradise900/result_project_python/wiki/How-to-work)
