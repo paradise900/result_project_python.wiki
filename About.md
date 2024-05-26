@@ -1,3 +1,5 @@
+# About us
+
 The main folders in the project are two. 
 
 The first is the coefficients_calculation. It contains a program with an already trained linear regression model.
