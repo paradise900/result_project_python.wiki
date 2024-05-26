@@ -9,7 +9,7 @@ You should have these libraries downloaded:
 
 ```git clone https://github.com/OkulusDev/Oxygen.git```
 
-2. Переход в директорию NeuroAuto
+2. Go to directory NeuroAuto
 
 ```cd result_project_python```
 
